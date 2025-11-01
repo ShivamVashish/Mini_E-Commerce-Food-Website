@@ -1,0 +1,50 @@
+[
+    {
+        "id":1,
+        "name":"Double Beef Burger",
+        "price":"₹180",
+        "image":"images/burger.png"
+    },
+    {
+        "id":2,
+        "name":"Veggie Pizza",
+        "price":"₹350",
+        "image":"images/pizza.png"
+    },
+    {
+        "id":3,
+        "name":"Chilli Patato",
+        "price":"₹150",
+        "image":"images/chilipatato.webp"
+    },
+    {
+        "id":4,
+        "name":"Sandwich",
+        "price":"₹100",
+        "image":"images/sandwich.png"
+    },
+    {
+        "id":5,
+        "name":"Spring Roll",
+        "price":"₹210",
+        "image":"images/spring-roll.png"
+    },
+    {
+        "id":6,
+        "name":"Spaghetti",
+        "price":"₹190",
+        "image":"images/spaghetti.png"
+    },
+    {
+        "id":7,
+        "name":"Mater Panner",
+        "price":"₹250",
+        "image":"images/mater.jpg"
+    },
+    {
+        "id":8,
+        "name":"Lasagna",
+        "price":"₹160",
+        "image":"images/lasagna.png"
+    }
+]
